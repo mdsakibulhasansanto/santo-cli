@@ -1,0 +1,5 @@
+.dart_tool/
+pubspec.lock
+build/
+# Already packed into lib/src/template_bundle.g.dart
+template/

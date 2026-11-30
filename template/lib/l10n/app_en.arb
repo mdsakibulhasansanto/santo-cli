@@ -1,0 +1,60 @@
+{
+  "@@locale": "en",
+  "brandFirst": "Amar",
+  "brandSecond": "Bazar",
+  "languageEnglish": "English",
+  "languageBangla": "বাংলা",
+  "changePhoto": "Profile photo",
+  "takePhoto": "Take photo",
+  "chooseFromGallery": "Choose from gallery",
+  "signInTitle": "Welcome back",
+  "signInSubtitle": "Sign in with your phone number and password.",
+  "signUpTitle": "Create account",
+  "signUpSubtitle": "It only takes a minute. Your account stays on this phone.",
+  "nameLabel": "Full name",
+  "phoneLabel": "Phone number",
+  "phoneHint": "01XXXXXXXXX",
+  "passwordLabel": "Password",
+  "confirmPasswordLabel": "Confirm password",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "signInButton": "Sign in",
+  "signUpButton": "Create account",
+  "noAccount": "New here?",
+  "createOne": "Create an account",
+  "haveAccount": "Already have an account?",
+  "signInInstead": "Sign in",
+  "errorNameRequired": "Enter your name",
+  "errorPhoneInvalid": "Enter a valid 11-digit mobile number",
+  "errorPasswordShort": "Use at least {min} characters",
+  "@errorPasswordShort": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "errorPasswordMismatch": "Passwords do not match",
+  "errorPhoneTaken": "An account with this number already exists. Sign in instead.",
+  "errorInvalidCredentials": "Wrong phone number or password",
+  "homeGreeting": "Hello, {name}",
+  "@homeGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeSignedInAs": "Signed in as {phone}",
+  "@homeSignedInAs": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "Settings",
+  "darkMode": "Dark mode",
+  "language": "Language",
+  "signOut": "Sign out"
+}
