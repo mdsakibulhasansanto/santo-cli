@@ -2,7 +2,7 @@ name: santo
 description: >-
   Create a ready-to-run Flutter app with Riverpod, go_router, Hive local login,
   Bangla/English, light/dark theme and FVM, in one command.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/mdsakibulhasansanto/santo-cli
 topics:
   - flutter

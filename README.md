@@ -11,6 +11,10 @@ cd my_shop
 fvm flutter run
 ```
 
+Prefer GitHub? The same app is a template repo:
+[santo-template](https://github.com/mdsakibulhasansanto/santo-template)
+(click **Use this template**).
+
 ## What you get
 
 - **Local login with Hive**: sign up, sign in, stay signed in after a

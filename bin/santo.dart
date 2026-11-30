@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:args/args.dart';
 import 'package:santo/santo.dart';
 
-const String version = '0.1.0';
+const String version = '0.1.1';
 
 ArgParser _createParser() => ArgParser()
   ..addOption('org', defaultsTo: 'com.example', help: 'Reverse domain for the app id.')
